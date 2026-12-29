@@ -208,6 +208,11 @@ function cleanSynopsis(value = "") {
         </section>
         <footer>ANIME HUB <span>•</span> Tahap 4 — metadata, watchlist & riwayat lokal</footer>
       </main>
+      <nav className="mobile-nav" aria-label="Menu utama">
+        <button className={tab === "home" ? "active" : ""} onClick={() => setTab("home")}><Film size={20}/>Beranda</button>
+        <button className={tab === "discover" ? "active" : ""} onClick={() => setTab("discover")}><Compass size={20}/>Jelajahi</button>
+        <button className={tab === "watchlist" ? "active" : ""} onClick={() => setTab("watchlist")}><Bookmark size={20}/>Watchlist ({favorites.length})</button>
+      </nav>
 
       {selected && <div className="modal-backdrop detail-backdrop-layer" onClick={() => setSelected(null)}>
         <div className="detail-modal cinematic-detail" onClick={(e) => e.stopPropagation()}>
